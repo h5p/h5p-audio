@@ -217,6 +217,7 @@ H5P.Audio.prototype.attach = function ($wrapper) {
       audio.style.height = (!!window.chrome && this.params.playerMode === 'full') ?
         '54px' : // Chromium based browsers like Chrome, Edge or Opera need explicit default height
         '100%';
+      audio.style.maxHeight = '100%'; // Prevent clipping if parent container gets set to hide overflow
     }
   }
 
